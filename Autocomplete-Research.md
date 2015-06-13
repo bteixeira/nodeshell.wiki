@@ -6,10 +6,8 @@ Examples:
 
 `$ cd nod<TAB>`
 
-Tokenizing succeeds.
-
-Parsing succeeds.
-
+Tokenizing succeeds.  
+Parsing succeeds.  
 COMMAND:cd
     ARG:nod*
 Completing a literal argument starting with "nod".
