@@ -5,6 +5,11 @@ What we will probably do is build the token stream and AST for the current line 
 Examples:
 
 `$ cd nod<TAB>`
+
+Tokenizing succeeds.
+
+Parsing succeeds.
+
 COMMAND:cd
     ARG:nod*
 Completing a literal argument starting with "nod".
