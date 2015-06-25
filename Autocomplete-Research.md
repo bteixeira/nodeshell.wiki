@@ -51,3 +51,9 @@ Tentative Algorithm
 
 5. If tokenization not successful?
 We could follow the same approach: either require a list of expectations on error, or append a special COMPLETION symbol to hint matchers that instead of matching they should rather return that list.
+
+
+Here's something more generic instead:
+It seems there are two error situations when tokenizing or parsing; the first one is when EOF was found and a token/symbol was expected; the second is when a symbol other than EOF was found that was not allowed. In the first situation the matching could have succeeded if the stream had not been interrupted; in the second one, it could not. We could use this not only to do auto-completion but also to support multi-line (detecting incomplete lines vs. lines that are necessarily erroneous)
+
+In any case the next step seems clear. All token matchers and parsers of any kind must return errors with details in the form {found: TOKEN, expected: [TOKEN_1, TOKEN_2, ...]}
