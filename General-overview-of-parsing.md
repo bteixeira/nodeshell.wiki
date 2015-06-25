@@ -74,6 +74,7 @@ When the `DescentParser` has obtained an array of tokens, it starts the recursiv
         !LTAMP !GLOB
 
 Some explanations:
+
     "AMP": "&"
     "DAMP": "&&"
     "DPIPE": "||"
