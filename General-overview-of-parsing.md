@@ -74,10 +74,10 @@ When the `DescentParser` has obtained an array of tokens, it starts the recursiv
         !LTAMP !GLOB
 
 Some explanations:
-"AMP": "&"
-"DAMP": "&&"
-"DPIPE": "||"
-"GT": ">"
-"LT": "<"
+    "AMP": "&"
+    "DAMP": "&&"
+    "DPIPE": "||"
+    "GT": ">"
+    "LT": "<"
 
 There is essentially one method for each grammar rule. Whenever a method returns an error, that error is propagated to the calling method. This is how an error is visible by the main `shell.js` and can be displayed on the console.
