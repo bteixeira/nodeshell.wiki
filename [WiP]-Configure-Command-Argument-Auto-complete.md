@@ -8,15 +8,18 @@ For each command there is a configuration value which lets the autocompleter det
 The configuration value may have one of the following types:
 
 
-*Function*
+_Function_
+
 The function will be called with the command name, the array of arguments in order, and the prefix.
 
 
-*Array*
+_Array_
+
 An array of possible literal values to be used as completions. If one of the elements is a function, it will be called just as described above.
 
 
-*Object*
+_Object_
+
 The keys of the object will be possible literal completions. The corresponding value will be used to generate possible completions for arguments following the current one. That value may be any one of the three different types, making the configuration nest-able.
 
 
